@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+header {
+  text-align: center;
+  border: 2px solid;
+  margin-bottom: 30px;
+}
+
+nav {
+  border-bottom: 3px double #333;
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+
+nav ul {
+  justify-content: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+footer {
+  text-align: center;
+  border: 2px solid;
+  margin-top: 10px;
+}
+/*# sourceMappingURL=P3.1303bb05.css.map */
