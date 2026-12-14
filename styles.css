@@ -1,32 +1,103 @@
+/* 1. VARIABLES DE COLOR */
+:root {
+  --fondo: #FAF8F5;      
+  --blanco: #FFFFFF;     
+  --oliva: #556B2F;    
+  --terracota: #C06C47;  
+  --texto: #2C2926;   
+  --borde: #E2DBD0;     
+}
+
+/* 2. BASE Y ESTRUCTURA */
 body {
   font-family: sans-serif;
-  margin: 0;
-  padding: 20px;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+  max-width: 1200px;     
+  margin: 0 auto;
+  padding: 10px;
 }
 
+header, section, footer {
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 40px;         
+  margin-bottom: 25px;
+}
+
+/* 3. CABECERA Y MENÚ */
 header {
-    border: 2px solid;
   text-align: center;
-  margin-bottom: 30px;
 }
 
-nav {
-  border-bottom: 3px double #333; 
-  padding-bottom: 10px;
-  margin-top: 10px;
+header > a {
+  font-family: Georgia, serif;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: var(--oliva);
+  text-decoration: none;
 }
 
 nav ul {
   list-style: none;
-  padding: 0;
-  margin: 0;
+  padding: 15px 0 0;
+  margin: 15px 0 0;
+  border-top: 1px solid var(--borde);
   display: flex;
   justify-content: center;
   gap: 25px;
 }
 
-footer {
-  border: 2px solid;
+nav a {
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--terracota);
+}
+
+/* 4. TEXTOS, IMÁGENES Y BOTÓN */
+h1, h2 {
+  font-family: Georgia, serif;
+  color: var(--oliva);
+  margin-top: 0;
+}
+
+img {
+  width: 100%;           
+  height: auto;          
+  display: block;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+#inicio > a {
+  display: inline-block;
+  background-color: var(--terracota);
+  color: var(--blanco);
+  padding: 14px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
   margin-top: 10px;
+}
+
+/* 5. RESERVAS Y PIE DE PÁGINA */
+#reservas {
+  background-color: var(--oliva);
+  color: var(--blanco);
   text-align: center;
+}
+
+#reservas h2 {
+  color: var(--blanco);
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
 }
