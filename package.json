@@ -5,14 +5,17 @@
   "source": "index.html",
   "scripts": {
     "start": "parcel",
-    "build": "parcel build",
+    "build": "parcel build index.html",
     "test": "echo \"Error: no test specified\" && exit 1"
-    
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "parcel": "^2.16.4"
+  },
+  "browserslist": "since 2016",
+  "dependencies": {
+    "lucide": "^1.94.0"
   }
 }

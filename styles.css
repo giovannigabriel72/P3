@@ -1,103 +1,222 @@
-/* 1. VARIABLES DE COLOR */
+/* 1. VARIABLES DE COLOR*/
 :root {
-  --fondo: #FAF8F5;      
-  --blanco: #FFFFFF;     
-  --oliva: #556B2F;    
-  --terracota: #C06C47;  
-  --texto: #2C2926;   
-  --borde: #E2DBD0;     
+  --fondo: #141312;      
+  --blanco: #1F1D1B;     
+  --oliva: #D4A373;      
+  --terracota: #E07A5F;  
+  --texto: #F2EFE9;      
+  --borde: #2E2B28;      
 }
 
-/* 2. BASE Y ESTRUCTURA */
+/* 2. BASE */
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: sans-serif;
+  font-family: system-ui, -apple-system, sans-serif;
   background-color: var(--fondo);
   color: var(--texto);
-  line-height: 1.6;
-  max-width: 1200px;     
+  line-height: 1.7;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 10px;
+  padding: 0 25px;
 }
 
-header, section, footer {
-  background-color: var(--blanco);
-  border: 1px solid var(--borde);
-  border-radius: 8px;
-  padding: 40px;         
-  margin-bottom: 25px;
-}
-
-/* 3. CABECERA Y MENÚ */
+/* 3. CABECERA*/
 header {
-  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 35px 0;
+  border-bottom: 1px solid var(--borde);
 }
 
 header > a {
   font-family: Georgia, serif;
-  font-size: 2.2rem;
-  font-weight: bold;
+  font-size: 1.8rem;
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: 3px;
   color: var(--oliva);
   text-decoration: none;
 }
 
 nav ul {
   list-style: none;
-  padding: 15px 0 0;
-  margin: 15px 0 0;
-  border-top: 1px solid var(--borde);
+  padding: 0;
+  margin: 0;
   display: flex;
-  justify-content: center;
   gap: 25px;
 }
 
 nav a {
   color: var(--texto);
   text-decoration: none;
-  font-weight: bold;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
 }
 
 nav a:hover {
-  color: var(--terracota);
+  color: var(--oliva);
+  border-bottom-color: var(--oliva);
 }
 
-/* 4. TEXTOS, IMÁGENES Y BOTÓN */
-h1, h2 {
+/**/
+#inicio {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  align-items: center;
+  gap: 50px;
+  padding: 70px 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+#inicio h1 {
+  font-size: 3.2rem;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+#inicio img {
+  grid-column: 2; 
+  grid-row: 1 / span 4;
+  max-width: 100%;
+  margin: 0;
+  border-radius: 4px;
+}
+
+#inicio > a {
+  justify-self: start;
+  display: inline-block;
+  background-color: transparent;
+  border: 1px solid var(--oliva);
+  color: var(--oliva);
+  padding: 14px 34px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+#inicio > a:hover {
+  background-color: var(--oliva);
+  color: var(--fondo);
+}
+
+/* 5. SECCIONES*/
+section {
+  padding: 60px 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+h1, h2, h3 {
   font-family: Georgia, serif;
+  font-weight: normal;
   color: var(--oliva);
   margin-top: 0;
 }
 
-img {
-  width: 100%;           
-  height: auto;          
-  display: block;
-  border-radius: 6px;
-  margin-bottom: 15px;
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
 }
 
-#inicio > a {
-  display: inline-block;
-  background-color: var(--terracota);
-  color: var(--blanco);
-  padding: 14px 28px;
-  border-radius: 6px;
+section a, article a {
   text-decoration: none;
-  font-weight: bold;
-  margin-top: 10px;
+  color: inherit;
 }
 
-/* 5. RESERVAS Y PIE DE PÁGINA */
+section a:hover h2,
+section a:hover h3 {
+  color: var(--terracota);
+}
+
+/* 6. IMÁGENES */
+img {
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+  display: block;
+  margin: 25px auto;
+  border-radius: 4px;
+}
+
+/* 7. RESERVAS Y PIE DE PÁGINA */
 #reservas {
-  background-color: var(--oliva);
-  color: var(--blanco);
+  background-color: var(--blanco);
+  padding: 60px 40px;
+  margin-top: 50px;
   text-align: center;
-}
-
-#reservas h2 {
-  color: var(--blanco);
+  border: 1px solid var(--borde);
 }
 
 footer {
   text-align: center;
-  font-size: 0.9rem;
+  padding: 40px 0;
+  font-size: 0.85rem;
+  color: #8C857B;
+  letter-spacing: 1px;
 }
+
+
+@media (max-width: 768px) {
+  #inicio {
+    grid-template-columns: 1fr;
+    padding: 40px 0;
+  }
+  #inicio img {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+
+.galeria img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.02);
+}
+
+/* Fondo para ver la imagen en grande */
+.visor-imagen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+.visor-imagen img {
+  max-width: 90%;
+  max-height: 90%;
+  border: 2px solid var(--oliva);
+}
+
+/* Estilo para los iconos de Lucide */
+.lucide {
+  width: 18px;
+  height: 18px;
+  color: var(--oliva);
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
